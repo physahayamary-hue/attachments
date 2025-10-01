@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ToonTown Express</title>
+  <style>
+    
+    body {
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fef6e4 url('background.jpg') no-repeat center center / cover;
+      color: #333;
+      width: 100%;
+    }
+
+    /* Animations */
+    @keyframes bounceIn {
+      0% { transform: scale(0.5); opacity: 0; }
+      60% { transform: scale(1.2); opacity: 1; }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(50px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+    }
+
+    header {
+      background: rgba(114, 177, 156, 0.7);
+      color: white;
+      padding: 20px;
+      text-align: center;
+      animation: bounceIn 1s ease-out;
+    }
+
+    nav {
+      background: #ffcc00;
+      padding: 10px;
+      text-align: center;
+      animation: slideUp 1.2s ease-out;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: #333;
+      text-decoration: underline;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      transform: scale(1.2);
+      color: #ff6600;
+    }
+
+    section {
+      width: 80%;
+      margin: 20px auto;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.85);
+      border-radius: 15px;
+      animation: slideUp 1.5s ease-in;
+    }
+
+    .character, .episode, .blog {
+      border-radius: 30px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      width: 700px;
+      padding: 15px;
+      transition: transform 0.3s ease, background-color 0.3s ease;
+      animation: pulse 3s infinite;
+    }
+
+    .character:hover, .episode:hover, .blog:hover {
+      transform: scale(1.05);
+      background-color: #fff3cd;
+    }
+
+    footer {
+      background: #130303;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🎉 Welcome to ToonTown Express!</h1>
+    <p>Dive into a World of Whimsy, Wackiness & Wonder</p>
+  </header>
+
+  <nav>
+    <a href="#characters">Characters</a>
+    <a href="#episodes">Episodes</a>
+    <a href="#fanart">Fan Art</a>
+    <a href="#games">Games</a>
+    <a href="#blog">Blog</a>
+  </nav>
+
+  <section id="characters">
+    <h2>🖌️ Featured Characters of the Month</h2>
+    <div class="character"><strong>Captain Quokka</strong> – The happiest superhero marsupial with a boomerang of justice.</div>
+    <div class="character"><strong>Zig & Zog</strong> – Alien twins who crash-landed on Earth and now run a taco truck.</div>
+    <div class="character"><strong>Miss Scribbles</strong> – A doodle come to life, spreading color wherever she goes.</div>
+  </section>
+
+  <section id="episodes">
+    <h2>🎬 Latest Episodes & Shorts</h2>
+    <div class="episode">*"Bubble Trouble"* – Watch Zig & Zog accidentally flood the city with soda.</div>
+    <div class="episode">*"Sketchy Business"* – Miss Scribbles battles a villain who erases joy.</div>
+    <div class="episode">*"Boomerang Blitz"* – Captain Quokka faces off against the evil Platypus Prime.</div>
+  </section>
+
+  <section id="fanart">
+    <h2>🎨 Fan Art Frenzy</h2>
+    <p>Submit your own cartoon creations and get featured in our gallery!</p>
+  </section>
+
+  <section id="games">
+    <h2>🕹️ Play & Explore</h2>
+    <ul>
+      <li>Toon Trivia Challenge</li>
+      <li>Create-a-Toon</li>
+      <li>Voice-a-Character</li>
+    </ul>
+  </section>
+
+  <section id="blog">
+    <h2>📢 ToonTalk Blog</h2>
+    <div class="blog">*"Why Cartoons Still Rule the World"* – A deep dive into animation’s cultural impact.</div>
+    <div class="blog">*"From Pencil to Pixel"* – Behind-the-scenes of how cartoons are made.</div>
+    <div class="blog">*"Top 10 Funniest Cartoon Moments Ever"* – Warning: may cause uncontrollable laughter.</div>
+  </section>
+
+  <footer>
+    <p>📬 “The Scribble Scoop” newsletter and never miss a toon-tastic update!</p>
+  </footer>
+
+</body>
+</html>
